@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Reemplaza por tu API Key de Maps SDK for Android -->
+    <string name="google_maps_key">PEGA_AQUI_TU_API_KEY</string>
+</resources>
