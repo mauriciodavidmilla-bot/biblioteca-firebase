@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "146063303284",
+    "project_id": "biblioteca-b8a90",
+    "storage_bucket": "biblioteca-b8a90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146063303284:android:f7c9bb33ef90e8682fa721",
+        "android_client_info": {
+          "package_name": "org.ejemplo.bibliotecafirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVvs2QxlWaJn1N5VCWU9hKxGXwsZv5V8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
